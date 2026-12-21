@@ -13,6 +13,30 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
+*AI-assisted reference solution for learning and practice.*
+
+```python
+a = int(input("Enter an integer: "))
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+```
+
 ## Output
 
+```text
+Enter an integer: 18
+EVEN
+```
+
+Additional test case:
+
+```text
+Enter an integer: -5
+ODD
+```
+
 ## Result
+
+The remainder after division by 2 determines whether the integer is even or odd.
