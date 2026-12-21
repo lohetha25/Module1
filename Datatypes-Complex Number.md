@@ -13,8 +13,6 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 a = int(input("Real part: "))
 b = int(input("Imaginary part: "))

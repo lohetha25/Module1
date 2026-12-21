@@ -16,8 +16,6 @@ To write a Python program that evaluates and prints the results of boolean and a
 
 ## 💻 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 a = 0 == True
 b = False == False

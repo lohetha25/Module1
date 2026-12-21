@@ -13,8 +13,6 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 a = int(input("Enter an integer: "))
 if a % 2 == 0:
